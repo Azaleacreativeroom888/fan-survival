@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サバイバルメモ | サバイバル勉強ノート</title>
+<meta name="description" content="「こういう場合どうするの？」という疑問と、その解説をまとめたサバイバルのQ&Aメモ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --teal:#008b8b;
+  --teal-deep:#00605f;
+  --teal-pale:#e3f4f3;
+  --paper:#f6fbfb;
+  --ink:#10302f;
+  --pine:#f5b82e;
+  --line:#b7dcdb;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN","Yu Gothic",sans-serif;line-height:1.85;font-size:16px}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--pine);outline-offset:3px}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+header.site{background:var(--teal);color:#fff}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px}
+.brand{font-weight:900;font-size:1.1rem;text-decoration:none;letter-spacing:.04em}
+nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:block;padding:6px 14px;border-radius:999px;text-decoration:none;font-weight:700;font-size:.95rem}
+nav a:hover{background:rgba(255,255,255,.18)}
+nav a[aria-current="page"]{background:#fff;color:var(--teal-deep)}
+
+.title{background:var(--teal);color:#fff;padding:12px 0 64px;position:relative}
+.title h1{margin:0 0 6px;font-size:clamp(1.9rem,5vw,2.6rem);font-weight:900}
+.title p{margin:0;max-width:34em}
+.title::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:36px;background:var(--paper);clip-path:polygon(0 100%,100% 100%,100% 0,95% 60%,90% 10%,85% 70%,80% 20%,75% 75%,70% 15%,65% 70%,60% 10%,55% 65%,50% 15%,45% 70%,40% 20%,35% 75%,30% 15%,25% 70%,20% 10%,15% 65%,10% 15%,5% 70%,0 20%)}
+
+.narrow{max-width:720px;margin:0 auto}
+.caution{background:var(--teal-pale);border-left:8px solid var(--pine);border-radius:12px;padding:14px 20px;margin:32px 0 0;font-size:.95rem}
+.caution p{margin:0}
+
+.toc{margin:28px 0 0;padding:0;list-style:none;border-top:2px solid var(--teal);counter-reset:q}
+.toc li{counter-increment:q;border-bottom:1px solid var(--line)}
+.toc a{display:flex;gap:12px;padding:10px 4px;text-decoration:none;font-weight:700}
+.toc a::before{content:"Q" counter(q);color:var(--teal-deep);font-weight:900;min-width:2.2em}
+.toc a:hover{background:var(--teal-pale)}
+
+.qa{background:#fff;border:2px solid var(--teal);border-radius:20px;margin:32px 0 0;overflow:hidden;scroll-margin-top:16px}
+.q,.a{display:grid;grid-template-columns:3.6em 1fr;gap:14px;padding:16px 22px}
+.q{background:var(--teal-pale);align-items:center}
+.q h2{margin:0;font-size:1.15rem;line-height:1.6;color:var(--teal-deep)}
+.badge{display:inline-block;text-align:center;font-weight:900;font-size:.85rem;border-radius:999px;padding:1px 0;line-height:1.7}
+.q .badge{background:var(--pine);color:var(--ink)}
+.a .badge{background:var(--teal);color:#fff;align-self:start;margin-top:4px}
+.a p{margin:0 0 10px}
+.a p:last-child{margin:0}
+.a ul{margin:0 0 10px;padding-left:1.3em}
+.a li{margin-bottom:2px}
+
+.back{display:inline-block;margin-top:32px;font-weight:700;color:var(--teal-deep)}
+
+footer{margin-top:72px;background:var(--teal-deep);color:#e8f7f6;padding:28px 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+@media (max-width:720px){
+  .q,.a{grid-template-columns:1fr;gap:6px;padding:14px 18px}
+  .badge{justify-self:start;padding:1px 16px}
+}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">サバイバル勉強ノート</a>
+    <nav aria-label="メインメニュー">
+      <ul>
+        <li><a href="index.html">ホーム</a></li>
+        <li><a href="blog.html">ブログ</a></li>
+        <li><a href="column.html" aria-current="page">コラム</a></li>
+        <li><a href="about.html">このサイトについて</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="title">
+  <div class="wrap">
+    <h1>サバイバルメモ</h1>
+    <p>「こういう場合どうするの？」という疑問と、その解説を一問一答でまとめています。</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="narrow">
+
+    <div class="caution">
+      <p>勉強中の自分用メモです。一般的な目安をまとめたもので、専門家の指導の代わりにはなりません。命に関わるときは、迷わず110番か119番に連絡してください。</p>
+    </div>
+
+    <ol class="toc" aria-label="質問の一覧">
+      <li><a href="#q1">山で道に迷ったらどうするの？</a></li>
+      <li><a href="#q2">飲める水がないときはどうするの？</a></li>
+      <li><a href="#q3">薪がしめっていて火がつかないときはどうするの？</a></li>
+      <li><a href="#q4">雨で体がぬれてしまったらどうするの？</a></li>
+      <li><a href="#q5">野草やキノコを見つけたら食べていいの？</a></li>
+      <li><a href="#q6">切り傷から血が止まらないときはどうするの？</a></li>
+      <li><a href="#q7">方角がわからなくなったらどうするの？</a></li>
+      <li><a href="#q8">暑い日に頭が痛くてふらふらしたらどうするの？</a></li>
+    </ol>
+
+    <section class="qa" id="q1">
+      <div class="q"><span class="badge">疑問</span><h2>山で道に迷ったらどうするの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>まず立ち止まって、落ち着くことが第一です。あわてて動き回ると、体力を使うだけでなく、さらに道からはなれてしまいます。</p>
+        <ul>
+          <li>来た道がはっきりわかるなら、そこまで戻る。</li>
+          <li>わからないなら、むやみに進まず、見通しのよい安全な場所で待つ。</li>
+          <li>沢を下るのは避ける。滝や崖が出てきたとき、登り返せなくなる危険がある。</li>
+          <li>電波が入るなら、早めに警察（110番）へ連絡する。</li>
+        </ul>
+        <p>早めに助けを呼ぶほうが、結果的に安全です。</p>
+      </div></div>
+    </section>
+
+    <section class="qa" id="q2">
+      <div class="q"><span class="badge">疑問</span><h2>飲める水がないときはどうするの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>川や湧き水はきれいに見えても、そのまま飲むのは避けます。目に見えない細菌や寄生虫がいることがあるからです。</p>
+        <p>基本は煮沸です。にごっているときは、布などでこしてから沸騰させます。沸騰後1分ほど（標高が高い場所では3分ほど）加熱するのが目安です。</p>
+        <p>海水は飲むと余計に脱水が進むので飲みません。</p>
+      </div></div>
+    </section>
+
+    <section class="qa" id="q3">
+      <div class="q"><span class="badge">疑問</span><h2>薪がしめっていて火がつかないときはどうするの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>外側がぬれていても、太い枝の中はかわいていることが多いので、割って内側を使います。</p>
+        <ul>
+          <li>地面にあるぬれた薪より、枯れたまま立っている枝のほうがかわいている。</li>
+          <li>細い枝（焚き付け）を、はじめに十分な量そろえておく。</li>
+          <li>風よけを作り、地面に枝を敷いて、湿気から火を離す。</li>
+        </ul>
+        <p>火をつけるときは、周りに燃えやすいものがないか確認し、立ち去る前に必ず消します。</p>
+      </div></div>
+    </section>
+
+    <section class="qa" id="q4">
+      <div class="q"><span class="badge">疑問</span><h2>雨で体がぬれてしまったらどうするの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>真冬でなくても、雨と風で体がぬれると、体温がどんどん下がります（低体温症）。</p>
+        <ul>
+          <li>風雨をさけられる場所に移動する。</li>
+          <li>ぬれた服を、かわいた服に着替える。</li>
+          <li>地面からの冷えを防ぐため、マットや枯れ葉などを下に敷く。</li>
+          <li>温かくて甘い飲み物や、食べ物をとる。</li>
+        </ul>
+        <p>体の震えが止まらない、ろれつが回らない、ぼんやりするときは危険な状態です。すぐに救助を求めます。</p>
+      </div></div>
+    </section>
+
+    <section class="qa" id="q5">
+      <div class="q"><span class="badge">疑問</span><h2>野草やキノコを見つけたら食べていいの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>確実に見分けられないものは、食べません。食べられる草と毒のある草は、よく似ているものがあります。たとえば、ニラとスイセン、ギョウジャニンニクとイヌサフランのまちがいによる中毒事故が実際に起きています。</p>
+        <p>キノコは特に見分けがむずかしいので、手を出さないのが安全です。</p>
+        <p>「3の法則」のとおり、食べ物がなくても人は数週間もちます。先に気にするのは、体温と水です。</p>
+      </div></div>
+    </section>
+
+    <section class="qa" id="q6">
+      <div class="q"><span class="badge">疑問</span><h2>切り傷から血が止まらないときはどうするの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>清潔な布やガーゼを傷口に当てて、手のひらでしっかり押さえ続けます（直接圧迫止血）。可能なら、傷口を心臓より高い位置にします。</p>
+        <p>血が布にしみてきても、布を外さず、上から重ねて押さえ続けます。外すと、止まりかけた血がまた出てしまいます。</p>
+        <p>強く押さえても止まらないとき、出血が多いときは、すぐに119番へ連絡します。</p>
+      </div></div>
+    </section>
+
+    <section class="qa" id="q7">
+      <div class="q"><span class="badge">疑問</span><h2>方角がわからなくなったらどうするの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>基本は、地図とコンパスを使うことです。持っていないときは、太陽を目安にします。</p>
+        <ul>
+          <li>太陽は東からのぼり、西にしずむ。</li>
+          <li>日本（北半球）では、正午ごろに太陽がほぼ真南にくる。</li>
+        </ul>
+        <p>木のコケの向きで方角を知る方法は、当てにならないと言われています。太陽や地図などで確かめます。</p>
+      </div></div>
+    </section>
+
+    <section class="qa" id="q8">
+      <div class="q"><span class="badge">疑問</span><h2>暑い日に頭が痛くてふらふらしたらどうするの？</h2></div>
+      <div class="a"><span class="badge">解説</span><div>
+        <p>熱中症の疑いがあります。すぐに涼しい日陰や風通しのよい場所へ移ります。</p>
+        <ul>
+          <li>服をゆるめて、首・わきの下・足の付け根を冷やす。</li>
+          <li>意識がはっきりしていれば、水分と塩分を少しずつとる。</li>
+        </ul>
+        <p>呼びかけへの反応がおかしい、自分で水が飲めない、けいれんがあるときは、すぐに119番へ連絡します。</p>
+      </div></div>
+    </section>
+
+    <a class="back" href="column.html">コラムにもどる</a>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 サバイバル勉強ノート</span>
+    <span>学んだことを、自分の言葉で。</span>
+  </div>
+</footer>
+
+</body>
+</html>
