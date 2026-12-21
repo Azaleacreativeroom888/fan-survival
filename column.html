@@ -56,6 +56,18 @@ h2{font-size:1.6rem;margin:0 0 8px;font-weight:900;color:var(--teal-deep)}
 .yonkoma .slot{aspect-ratio:5/3;position:relative}
 .yonkoma .slot b{position:absolute;top:6px;left:10px;font-size:1rem}
 
+/* サバイバルメモ リンクボックス */
+.memo-box{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;text-decoration:none;background:#fff;border:2px solid var(--teal);border-left:12px solid var(--pine);border-radius:18px;padding:20px 24px;max-width:720px}
+.memo-box:hover{background:var(--teal);color:#fff}
+.memo-box .qa{display:grid;gap:4px;font-weight:900;font-size:.9rem;text-align:center}
+.memo-box .qa span{padding:2px 14px;border-radius:999px;background:var(--teal-pale);color:var(--teal-deep)}
+.memo-box .qa span+span{background:var(--teal);color:#fff}
+.memo-box:hover .qa span{background:#fff;color:var(--teal-deep)}
+.memo-box h3{margin:0 0 2px;font-size:1.2rem}
+.memo-box p{margin:0;font-size:.95rem}
+.memo-box .arrow{font-weight:900;font-size:1.6rem;color:var(--teal)}
+.memo-box:hover .arrow{color:var(--pine)}
+
 /* 記事 */
 .articles{border-top:2px solid var(--teal);margin:0;padding:0;list-style:none}
 .articles li{padding:16px 4px;border-bottom:1px solid var(--line);display:grid;grid-template-columns:7.5em 1fr;gap:12px}
@@ -78,6 +90,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .articles li{grid-template-columns:1fr;gap:2px}
   article.essay{padding:22px 18px 14px}
   .work.yonkoma{grid-row:auto}
+  .memo-box{grid-template-columns:1fr auto;padding:18px}
+  .memo-box .qa{grid-column:1/-1;grid-auto-flow:column;justify-content:start}
 }
 </style>
 </head>
@@ -104,6 +118,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <p>サバイバルに関する漫画やイラスト、4コマ、それから小論文形式の軽い読み物を置いています。</p>
     <div class="jump">
       <a href="#works">漫画・イラスト</a>
+      <a href="#memo">サバイバルメモ</a>
       <a href="#essays">読み物</a>
     </div>
   </div>
@@ -140,6 +155,21 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <h3>イラスト：シェルターの図（サンプル）</h3>
       </div>
     </div>
+  </div>
+</section>
+
+<section id="memo">
+  <div class="wrap">
+    <h2>サバイバルメモ</h2>
+    <p class="lead">「こういう場合どうするの？」という疑問を、解説つきでまとめたページです。</p>
+    <a class="memo-box" href="report1.html">
+      <div class="qa" aria-hidden="true"><span>疑問</span><span>解説</span></div>
+      <div>
+        <h3>サバイバルメモ</h3>
+        <p>こういう場合どうするの？という疑問と、その答えを一問一答でまとめています。</p>
+      </div>
+      <span class="arrow" aria-hidden="true">›</span>
+    </a>
   </div>
 </section>
 
